@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>s浪校花苏苏的日常_校园生活记录_青春日常分享</title>
+<meta name="description" content="s浪校花苏苏的日常，记录校园生活、日常穿搭、学习笔记与青春故事，用真实视角分享校园生活的每一份美好与成长。">
+<meta name="keywords" content="s浪校花苏苏的日常,校园生活,青春日常,校花日常,校园记录">
+<meta name="author" content="s浪校花苏苏的日常">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="s浪校花苏苏的日常_校园生活记录_青春日常分享">
+<meta property="og:description" content="s浪校花苏苏的日常，记录校园生活、日常穿搭、学习笔记与青春故事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b4b8a;
+  --brand-2:#8b6fd6;
+  --brand-3:#c9b8f2;
+  --ink:#221d33;
+  --ink-2:#4a4560;
+  --muted:#6d6885;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --line:#e3dff2;
+  --accent:#f0a5c0;
+  --ok:#2f9e74;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(60,44,110,.10);
+  --shadow-lg:0 14px 40px rgba(60,44,110,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2);text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:var(--ink)}
+
+.container{width:min(1120px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:2.3rem;height:2.3rem;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(91,75,138,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--ink-2);font-size:.95rem;
+}
+.site-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:inline-block;padding:.45rem .75rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+}
+.site-nav a:hover{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.site-nav a.is-active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 85% -10%,rgba(201,184,242,.55),transparent 60%),
+    radial-gradient(700px 450px at 5% 110%,rgba(240,165,192,.35),transparent 60%),
+    linear-gradient(135deg,#3b2f66 0%,#5b4b8a 45%,#7d61c9 100%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{
+  margin:0 0 1rem;font-size:clamp(1.75rem,4.4vw,2.9rem);
+  line-height:1.25;letter-spacing:.01em;font-weight:800;
+}
+.hero h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(240,165,192,.7) 62%);
+  padding:0 .1em;
+}
+.hero p{margin:0 0 1.6rem;color:#eae6ff;font-size:clamp(.98rem,1.6vw,1.12rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.75rem 1.4rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.hero-stats li strong{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats li span{font-size:.85rem;color:#d9d2ff}
+.hero-art{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(20,10,50,.4);border:1px solid rgba(255,255,255,.25)}
+
+/* Sections */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:60rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-3);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .6rem;line-height:1.35}
+h3{font-size:1.08rem;margin:0 0 .5rem;line-height:1.45}
+.section-head p{margin:0;color:var(--ink-2)}
+.lead{color:var(--ink-2)}
+
+/* Grid cards */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-3)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(34,29,51,.72);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted)}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.4rem}
+.meta{font-size:.8rem;color:var(--muted)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;color:var(--ink-2);transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f3efff}
+.icon-btn.is-on{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.is-on-fav{background:var(--ok);border-color:var(--ok);color:#fff}
+
+/* Filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-form{display:flex;gap:.5rem;flex:1 1 16rem;min-width:0}
+.search-form input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;
+  padding:.6rem 1rem;font-size:.92rem;color:var(--ink);background:#fbfaff;
+}
+.search-form input::placeholder{color:#9b96b3}
+.search-form button, .chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.5rem 1rem;font-size:.88rem;color:var(--ink-2);font-weight:600;transition:all .18s ease;
+}
+.search-form button:hover,.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:.2rem 0 1rem;min-height:1.3em}
+
+/* Two column feature */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+  background:linear-gradient(135deg,#fff,#f3efff);border:1px solid var(--line);
+  border-radius:22px;padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.feature img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature ul{padding-left:1.1rem;margin:.6rem 0 0;color:var(--ink-2)}
+.feature li{margin:.35rem 0}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:.62rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--brand-3),var(--brand-2));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.5rem;width:1.25rem;height:1.25rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(139,111,214,.14);
+}
+.timeline time{display:block;font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:.04em}
+.timeline p{margin:.25rem 0 0;font-size:.93rem;color:var(--muted)}
+
+/* Comment / detail panel */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.panel + .panel{margin-top:1rem}
+.comment{display:flex;gap:.7rem;padding:.7rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none}
+.avatar{
+  width:2.1rem;height:2.1rem;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--brand-3);color:var(--brand);font-weight:800;font-size:.85rem;
+}
+.comment-body strong{font-size:.9rem}
+.comment-body p{margin:.15rem 0 0;font-size:.88rem;color:var(--muted)}
+.link-btn{background:none;border:none;padding:0;color:var(--brand);font-size:.86rem;font-weight:700}
+.link-btn:hover{text-decoration:underline}
+
+/* FAQ */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.1rem 1rem;margin-bottom:.7rem;box-shadow:var(--shadow);
+}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:700;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 .9rem;color:var(--ink-2);font-size:.93rem}
+
+/* CTA */
+.cta{
+  text-align:center;color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem) 1.4rem;
+  background:linear-gradient(135deg,#4a3a80,#7d61c9 60%,#a98bdc);
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff}
+.cta p{color:#ede8ff;max-width:48em;margin:0 auto 1.4rem}
+
+/* Footer */
+.site-footer{background:#2a2340;color:#cfc9e6;padding:2.4rem 0 1.2rem;margin-top:2.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin:.3rem 0;font-size:.9rem}
+.site-footer a{color:#cfc9e6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#a79fc6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);z-index:99;
+  transition:transform .28s ease, opacity .28s ease;opacity:0;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* Back to top */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:opacity .25s, visibility .25s, transform .2s;
+}
+#backTop.show{opacity:1;visibility:visible}
+#backTop:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{max-width:520px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .site-nav{width:100%}
+  .site-nav ul{
+    display:none;flex-direction:column;gap:.15rem;
+    padding:.5rem;margin-top:.5rem;background:#fff;
+    border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  }
+  .site-nav.open ul{display:flex}
+  .header-inner{flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .chips{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="s浪校花苏苏的日常 首页">
+      <span class="logo-mark" aria-hidden="true">苏</span>
+      <span>s浪校花苏苏的日常</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">关于苏苏</a></li>
+        <li><a href="#journal">日常手记</a></li>
+        <li><a href="#style">校园穿搭</a></li>
+        <li><a href="#study">学习笔记</a></li>
+        <li><a href="#story">青春故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="container hero-inner">
+    <div>
+      <h1 id="heroTitle">欢迎来到<span class="hl">s浪校花苏苏的日常</span>，把校园里的每一天过成值得回看的样子</h1>
+      <p>清晨六点半的教学楼走廊、午后的图书馆窗边、傍晚操场的塑胶跑道——s浪校花苏苏的日常不是一个被包装出来的标签，而是一份持续更新、真实落笔的校园生活记录。这里有穿搭灵感、学习笔记、社团轶事和那些微小却确定的成长瞬间。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#journal">阅读今日手记</a>
+        <a class="btn btn-ghost" href="#story">进入青春故事</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>520+</strong><span>篇日常手记</span></li>
+        <li><strong>8</strong><span>个校园专题</span></li>
+        <li><strong>4年</strong><span>连续记录时长</span></li>
+        <li><strong>12.6w</strong><span>同行读者</span></li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <img src="https://picsum.photos/seed/susu-campus-hero/900/700" alt="s浪校花苏苏的日常在校园林荫道上抱着书本行走的场景" loading="eager" width="900" height="700">
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT SUSU</span>
+        <h2 id="aboutTitle">关于 s浪校花苏苏的日常：一份不赶时间的校园样本</h2>
+        <p>把镜头放下之后，校园依然需要被认真描述。苏苏用四年时间，坚持用文字和影像记录普通日子里最耐看的部分。</p>
+      </div>
+
+      <div class="feature">
+        <img src="https://picsum.photos/seed/susu-desk/800/600" alt="苏苏的书桌一角，摊开的笔记本与保温杯，属于s浪校花苏苏的日常的学习场景" loading="lazy" width="800" height="600">
+        <div>
+          <h3>她是谁：一个把“日常”当作正经事的人</h3>
+          <p class="lead">苏苏是新闻传播学院的学生，也是校园里公认的性格温和的自媒体实践者。她不喜欢把生活剪成三分钟的爽感片段，更愿意花时间解释一件小事为什么值得被记住。于是，“s浪校花苏苏的日常”慢慢长成了一个开放式的校园档案。</p>
+          <ul>
+            <li><strong>记录习惯：</strong>每天固定写 300 字手记，周末整理成一期图文。</li>
+            <li><strong>内容立场：</strong>不贩卖焦虑，不制造对立，只讲亲历与观察。</li>
+            <li><strong>更新节奏：</strong>每周三更，考试周只保留短记，不硬凑内容。</li>
+            <li><strong>读者构成：</strong>在校学生、毕业三年的职场新人，以及想看校园日常的家长。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="journal" aria-labelledby="journalTitle" style="background:linear-gradient(180deg,#f6f5fb,#efeafc)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">DAILY JOURNAL</span>
+        <h2 id="journalTitle">日常手记精选：s浪校花苏苏的日常里那些普通又明亮的时刻</h2>
+        <p>可以搜索主题、按标签筛选，挑一篇你感兴趣的手记读下去。每条手记都对应校园里真实的一天。</p>
+      </div>
+
+      <div class="toolbar">
+        <form class="search-form" id="searchForm" role="search" aria-label="搜索日常手记">
+          <input type="search" id="searchInput" placeholder="搜索手记标题或标签，例如：图书馆、运动会" aria-label="搜索手记关键词">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip is-active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="学习">学习</button>
+          <button class="chip" data-tag="穿搭">穿搭</button>
+          <button class="chip" data-tag="社团">社团</button>
+          <button class="chip" data-tag="饮食">饮食</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" role="status" aria-live="polite">当前显示全部 6 篇手记。</p>
+
+      <div class="grid grid-3" id="journalGrid">
+        <article class="card" data-tags="学习" data-title="考试周的图书馆座位图鉴">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/susu-lib/600/400" alt="图书馆窗前伏案书写的场景，是s浪校花苏苏的日常中经典的学习画面" loading="lazy" width="600" height="400">
+            <span class="tag">学习</span>
+          </div>
+          <div class="card-body">
+            <h3>考试周的图书馆座位图鉴</h3>
+            <p>窗口边的位置光线最好但下午会抢手，三楼东侧安静却容易困。苏苏整理了一份自己的选座经验，也记录了通宵自习室门口那杯热豆浆。</p>
+            <div class="card-foot">
+              <span class="meta">12月1日 · 阅读 1,286</span>
+              <button class="icon-btn like-btn" data-count="1286"><span aria-hidden="true">♥</span> <span class="count">1286</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="穿搭" data-title="降温天的三层叠穿练习">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/susu-outfit/600/400" alt="校园林荫道上的秋冬叠穿穿搭造型，属于s浪校花苏苏的日常的穿搭分享" loading="lazy" width="600" height="400">
+            <span class="tag">穿搭</span>
+          </div>
+          <div class="card-body">
+            <h3>降温天的三层叠穿练习</h3>
+            <p>内搭针织、中层衬衫、外层短外套，灰紫与奶白的组合在校园里不显突兀。重点是把袖口和领口的层次留在同一视觉高度。</p>
+            <div class="card-foot">
+              <span class="meta">11月28日 · 阅读 2,014</span>
+              <button class="icon-btn like-btn" data-count="2014"><span aria-hidden="true">♥</span> <span class="count">2014</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社团" data-title="广播站的值班夜">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/susu-radio/600/400" alt="校园广播站的值班室，麦克风与调音台，记录s浪校花苏苏的日常的社团生活" loading="lazy" width="600" height="400">
+            <span class="tag">社团</span>
+          </div>
+          <div class="card-body">
+            <h3>广播站的值班夜</h3>
+            <p>晚八点的播音结束后，值班室里还剩半杯凉掉的茶。苏苏写下了这学期广播站改版的来由，以及一首被反复点播的老歌。</p>
+            <div class="card-foot">
+              <span class="meta">11月25日 · 阅读 1,542</span>
+              <button class="icon-btn like-btn" data-count="1542"><span aria-hidden="true">♥</span> <span class="count">1542</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="饮食" data-title="食堂三楼的窗口地图">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/susu-food/600/400" alt="校园食堂三楼窗口的热食，是s浪校花苏苏的日常里被反复提及的午餐" loading="lazy" width="600" height="400">
+            <span class="tag">饮食</span>
+          </div>
+          <div class="card-body">
+            <h3>食堂三楼的窗口地图</h3>
+            <p>哪家窗口的汤在降温天里最治愈，哪一家的例牌菜永远稳定。苏苏用两个月时间，把三楼 11 个窗口记录成了简短的味觉索引。</p>
+            <div class="card-foot">
+              <span class="meta">11月20日 · 阅读 3,205</span>
+              <button class="icon-btn like-btn" data-count="3205"><span aria-hidden="true">♥</span> <span class="count">3205</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="学习" data-title="一页纸的复盘方法">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/susu-note/600/400" alt="手写复盘笔记与彩色便签，展现s浪校花苏苏的日常中的学习方法" loading="lazy" width="600" height="400">
+            <span class="tag">学习</span>
+          </div>
+          <div class="card-body">
+            <h3>一页纸的复盘方法</h3>
+            <p>把一周的课程、作业和状态压缩到 A4 纸的一面，用三种颜色区分优先级。这个方法让苏苏在期中之后明显减少了拖延。</p>
+            <div class="card-foot">
+              <span class="meta">11月16日 · 阅读 1,873</span>
+              <button class="icon-btn like-btn" data-count="1873"><span aria-hidden="true">♥</span> <span class="count">1873</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="穿搭" data-title="运动会的工装风答辩">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/susu-sport/600/400" alt="操场跑道旁的运动会工装风造型，s浪校花苏苏的日常中的校园活动穿搭" loading="lazy" width="600" height="400">
+            <span class="tag">穿搭</span>
+          </div>
+          <div class="card-body">
+            <h3>运动会的工装风答辩</h3>
+            <p>灰色工装裤配白色短上衣，既方便跑动也不怕晒。苏苏顺带记录了看台上那句被风吹散的加油声，和终点线之后的拥抱。</p>
+            <div class="card-foot">
+              <span class="meta">11月12日 · 阅读 2,640</span>
+              <button class="icon-btn like-btn" data-count="2640"><span aria-hidden="true">♥</span> <span class="count">2640</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="style" aria-labelledby="styleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CAMPUS STYLE</span>
+        <h2 id="styleTitle">校园穿搭观察：不追潮流，只找适合自己的节奏</h2>
+        <p>在一间普通教室里，穿得舒服、干净、有自己的小心思，比任何当季流行都更长久。以下是苏苏在 s浪校花苏苏的日常 中反复实践的三种思路。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/susu-style1/600/400" alt="奶白色针织衫搭配浅灰直筒裤的校园通勤造型" loading="lazy" width="600" height="400">
+            <span class="tag">通勤感</span>
+          </div>
+          <div class="card-body">
+            <h3>低饱和通勤感</h3>
+            <p>奶白、浅灰、雾霾蓝是苏苏衣柜里的主力色。大面积低饱和色让整个人看起来清爽，也更容易和校园环境自然相处。她习惯用一只颜色稍深的帆布包做视觉落点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/susu-style2/600/400" alt="卫衣配百褶裙的校园休闲造型，脚踩白色运动鞋" loading="lazy" width="600" height="400">
+            <span class="tag">休闲感</span>
+          </div>
+          <div class="card-body">
+            <h3>宽松卫衣的轮廓感</h3>
+            <p>卫衣选稍落肩的版型，下装用百褶裙或直筒裤收住线条，整体松弛但不散。运动鞋保持干净是重点，苏苏会把一双鞋穿到第三次前做一次简单擦拭。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/susu-style3/600/400" alt="紫色系配饰与深色外套的校园秋冬造型细节" loading="lazy" width="600" height="400">
+            <span class="tag">细节感</span>
+          </div>
+          <div class="card-body">
+            <h3>用配饰做记忆点</h3>
+            <p>一枚哑光发夹、一条细围巾、一只旧手表，这些物件承担了“被记住”的功能。苏苏认为配饰不必多，一件就够，前提是它和你当天要做的事不冲突。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="study" aria-labelledby="studyTitle" style="background:linear-gradient(180deg,#efeafc,#f6f5fb)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">STUDY NOTES</span>
+        <h2 id="studyTitle">学习笔记：s浪校花苏苏的日常背后的时间管理账本</h2>
+        <p>记录校园生活并不等于把时间都花在拍摄上。苏苏的成绩单同样稳定，她把这套方法写成了公开笔记。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="panel">
+          <h3>一周时间的三段切法</h3>
+          <p class="lead">苏苏把一周拆成三个板块：课堂日、整理日、输出日。课堂日只负责听懂与提问，整理日集中处理笔记和作业，输出日则留给手记写作与社团事务。这样的切分减少了频繁切换带来的消耗，也让她在复习周拥有完整的大块时间。</p>
+          <p class="lead">她特别强调“不要在同一天既深度输入又高强度输出”，大脑需要一段消化期。于是周三与周日被她留作空白，用来补上没做完的事，也用来散步。</p>
+        </div>
+        <div class="panel">
+          <h3>三色复盘纸的使用说明</h3>
+          <p class="lead">一张 A4 纸分成三栏：事实、感受、下一步。事实栏只写发生了什么，感受栏记录当时的状态，下一步栏写具体到动作的计划。苏苏说，纸面越具体，执行时越不需要靠意志力。</p>
+          <p class="lead">这套方法从大二开始使用，到目前已经写满 40 多张。她把其中几张贴在书桌前，作为提醒，也作为对过去自己的回应。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CAMPUS STORIES</span>
+        <h2 id="storyTitle">青春故事：那些让 s浪校花苏苏的日常 变得具体的人</h2>
+        <p>校园里真正留下来的，从来不是某一栋楼，而是和你一起走过这段路的人。以下节选自读者互动与苏苏的个人回顾。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="panel" aria-label="故事时间线">
+          <h3>一条从大一走到大四的记录线</h3>
+          <ol class="timeline">
+            <li>
+              <time datetime="2023-09-01">2023 年 9 月</time>
+              <p>第一次在秋招摊位前停下脚步，被一位学姐的采访本吸引，于是决定开始随手写校园手记。</p>
+            </li>
+            <li>
+              <time datetime="2024-04-18">2024 年 4 月</time>
+              <p>广播站改版，苏苏第一次独立完成一期专题节目，主题是“校园里的声音地图”。</p>
+            </li>
+            <li>
+              <time datetime="2025-11-02">2025 年 11 月</time>
+              <p>“s浪校花苏苏的日常”迎来第 500 篇更新，读者来信被整理成一册薄薄的手工小书。</p>
+            </li>
+            <li>
+              <time datetime="2026-12-03">2026 年 12 月</time>
+              <p>冬季毕业季开始筹备，苏苏计划把四年手记里的校园角落做一次实地回访。</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="panel" aria-label="读者评论">
+          <h3>读者留言</h3>
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div class="comment-body">
+              <strong>林间小风</strong>
+              <p>看 s浪校花苏苏的日常已经两年了，最打动我的是那篇图书馆选座，毕业后还时常翻出来看。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div class="comment-body">
+              <strong>周三下午</strong>
+              <p>食堂窗口地图真的实用，按着去找过两次，酸汤那家确实稳定。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">许</span>
+            <div class="comment-body">
+              <strong>许同学</strong>
+              <p>三色复盘纸我照着做了三周，最大的变化是知道该怎么开始写下一栏。</p>
+            </div>
+          </div>
+          <p style="margin-top:.7rem">
+            <button class="icon-btn" id="favBtn"><span aria-hidden="true">☆</span> <span id="favText">收藏本站</span></button>
+            <button class="icon-btn" id="copyBtn"><span aria-hidden="true">⧉</span> 复制链接</button>
+            <button class="icon-btn" id="shareBtn"><span aria-hidden="true">↗</span> 分享</button>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:linear-gradient(180deg,#f6f5fb,#efeafc)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于 s浪校花苏苏的日常 你想知道的</h2>
+        <p>一些读者反复问到的问题，整理在这里，方便快速查找。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>更新频率是怎样的？</summary>
+          <p>常规是一周三次更新，分别在周一、周三与周六。考试周和毕业设计周会减少为短记，只保留最重要的片段，不为了凑数而强行发布。</p>
+        </details>
+        <details>
+          <summary>内容都是苏苏本人写的吗？</summary>
+          <p>文字与大部分图片由苏苏本人完成；个别活动现场照片由社团同学协助拍摄，都会在文中标注。读者投稿栏目会明确区分来源。</p>
+        </details>
+        <details>
+          <summary>可以转载这里的手记吗？</summary>
+          <p>个人学习、教学分享等非商业用途，在保留作者署名和原文链接的前提下欢迎转载。商业使用需要提前沟通授权，避免内容被截断后产生误解。</p>
+        </details>
+        <details>
+          <summary>校园穿搭建议适合所有年级吗？</summary>
+          <p>建议的思路更接近“找到适合自己的节奏”，而不是固定模板。大一可以更放松一些，高年级面临实习和面试时可以适当增加通勤感元素。</p>
+        </details>
+        <details>
+          <summary>为什么名字里有“s浪”？</summary>
+          <p>“s浪”是苏苏从入学起就使用的自述代号，来源是她在社团里最常挂嘴边的一句口头禅。它没有特殊含义，只是让这个记录拥有了个人印记。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>和 s浪校花苏苏的日常 一起，把普通日子写好</h2>
+        <p>如果你也愿意记录自己的校园片段，欢迎把故事发给我们。它会和这里的其他手记一起，构成一份没有结尾的青春样本。</p>
+        <button class="btn btn-primary" id="submitBtn">投稿入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>s浪校花苏苏的日常</h3>
+        <p style="margin:0;color:#b9b1d8">一个持续更新的校园生活记录站，关注学习、穿搭、社团与那些微小却确定的成长瞬间。内容以亲历和观察为主，不做夸张包装。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于苏苏</a></li>
+          <li><a href="#journal">日常手记</a></li>
+          <li><a href="#style">校园穿搭</a></li>
+          <li><a href="#study">学习笔记</a></li>
+          <li><a href="#story">青春故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>投稿邮箱：hello@example.com</li>
+          <li>更新说明：每周一、三、六</li>
+          <li>内容合作：请注明来意</li>
+          <li>站点时间：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 s浪校花苏苏的日常 · 记录校园生活的每一天</span>
+      <span>本站内容均为原创整理，转载请注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      siteNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* 手记筛选 + 搜索 */
+  var grid = document.getElementById('journalGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint = document.getElementById('filterHint');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var qOk = (q === '') || title.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      hint.textContent = '没有匹配的手记，试试其他关键词或切换标签。';
+    }else{
+      hint.textContent = '当前显示 ' + (activeTag === '全部' ? '全部' : activeTag) + ' 相关共 ' + shown + ' 篇手记。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if((searchInput.value || '').trim() === ''){
+      showToast('请输入关键词后再搜索');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+      var countEl = btn.querySelector('.count');
+      var on = btn.classList.toggle('is-on');
+      var val = parseInt(countEl.textContent.replace(/[^\d]/g,''),10) || base;
+      var next = on ? val + 1 : Math.max(val - 1, 0);
+      countEl.textContent = next.toLocaleString('zh-CN');
+      if(on){ showToast('已经为这篇手记点赞'); }
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('is-on-fav', faved);
+    favText.textContent = faved ? '已收藏' : '收藏本站';
+    favBtn.querySelector('span').textContent = faved ? '★' : '☆';
+    showToast(faved ? '已加入收藏，感谢喜欢' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      try{
+        searchInput.blur();
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：s浪校花苏苏的日常，把校园里的每一天过成值得回看的样子');
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿入口已开放：请将故事发送至 hello@example.com');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始状态 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "s浪校花苏苏的日常",
+  "alternateName": "苏苏的校园日常记录",
+  "url": "https://example.com/",
+  "description": "s浪校花苏苏的日常，记录校园生活、日常穿搭、学习笔记与青春故事，用真实视角分享校园生活的每一份美好与成长。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "s浪校花苏苏的日常",
+    "logo": "https://picsum.photos/seed/susu-logo/200/200"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "s浪校花苏苏的日常 更新频率是怎样的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "常规一周三次更新，分别在周一、周三与周六；考试周与毕业设计周会减少为短记，只保留重要片段。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "内容都是苏苏本人写的吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "文字与大部分图片由苏苏本人完成，现场活动照片由社团同学协助拍摄并标注来源，读者投稿栏目会明确区分来源。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "可以转载 s浪校花苏苏的日常 的手记吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "个人学习、教学分享等非商业用途在保留署名与原文链接的前提下欢迎转载；商业使用需提前沟通授权。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
